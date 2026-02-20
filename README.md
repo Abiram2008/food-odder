@@ -1,4 +1,4 @@
-##################### 🍽 Zomato Mini – Food Ordering Web App
+##🍽 Zomato Mini – Food Ordering Web App
 
 A modern, responsive **Zomato-inspired food ordering web application** built using **HTML, CSS, and JavaScript**.
 
