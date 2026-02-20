@@ -1,4 +1,4 @@
-### 🍽 Zomato Mini – Food Ordering Web App
+##################### 🍽 Zomato Mini – Food Ordering Web App
 
 A modern, responsive **Zomato-inspired food ordering web application** built using **HTML, CSS, and JavaScript**.
 
@@ -6,7 +6,7 @@ This project simulates a real-world food ordering platform with cart management,
 
 ---
 
-## 🚀 Live Features
+####### 🚀 Live Features
 
 ✨ Modern Zomato-style UI
 🔍 Real-time food search
@@ -19,7 +19,7 @@ This project simulates a real-world food ordering platform with cart management,
 
 ---
 
-## 🧠 Project Highlights
+########### 🧠 Project Highlights
 
 * Dynamic rendering using JavaScript
 * DOM manipulation for real-time updates
@@ -30,7 +30,7 @@ This project simulates a real-world food ordering platform with cart management,
 
 ---
 
-## 🛠 Tech Stack
+########## 🛠 Tech Stack
 
 * **HTML5** – Structure
 * **CSS3** – Styling & Responsive Layout
@@ -39,7 +39,7 @@ This project simulates a real-world food ordering platform with cart management,
 
 ---
 
-## 📂 Project Structure
+########## 📂 Project Structure
 
 ```
 zomato-mini/
@@ -50,7 +50,7 @@ zomato-mini/
 
 ---
 
-## 💡 How It Works
+######## 💡 How It Works
 
 1. Food items are stored in a JavaScript array.
 2. Items are dynamically rendered into cards.
@@ -60,16 +60,8 @@ zomato-mini/
    * Quantity system activates
    * Data is stored in LocalStorage
 4. Cart restores automatically after page refresh.
-
----
-
-## 📸 Screenshots
-
-(Add screenshots here after uploading images)
-
----
-
-## 🎯 Learning Outcome
+---------------------------------------------------------------------------------------------------------------------------------
+########## 🎯 Learning Outcome
 
 This project demonstrates:
 
@@ -79,9 +71,9 @@ This project demonstrates:
 * JavaScript array manipulation
 * LocalStorage integration
 
----
+--------------------------------------------------------------------------------------------------------------------------
 
-## 🌟 Future Improvements
+########## 🌟 Future Improvements
 
 * Payment gateway integration
 * Backend with Node.js & Database
@@ -89,23 +81,14 @@ This project demonstrates:
 * Admin dashboard
 * React version
 
----
+--------------------------------------------------------------------------------------------------------------------------
 
-## 📌 Author
+########### 📌 Author
 
 Developed with passion and attention to detail.
 Building practical frontend projects to simulate real-world applications.
 
----
-
-If you want, I can also give:
-
-* 🔥 Short LinkedIn project description
-* 📄 Resume project description (1–2 lines powerful version)
-* 🎨 GitHub banner design idea
-* 🏆 Professional portfolio description
-
-Tell me where you want to use it next.
+-------------------------------------------------------------------------------------------------------------------------
 
 
 
